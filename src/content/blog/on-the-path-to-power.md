@@ -3,9 +3,9 @@ title: "On the Path to Power: a brief review on Robert Greene’s ‘The 48 Laws
 slug: "on-the-path-to-power"
 date: "2021-05-31"
 category: "write-ups"
-excerpt: "A brief, critical reading of Robert Greene’s The 48 Laws of Power and its view of authority."
+excerpt: "A brief review of Robert Greene’s The 48 Laws of Power"
 kind: "review"
-coverImage: "/assets/blog/on-the-path-to-power-1-the-48-laws-of-power.jpg"
+coverImage: "/assets/blog/on-the-path-to-power/on-the-path-to-power-1-the-48-laws-of-power.jpg"
 originalUrl: "https://seventhinsight.wordpress.com/2021/05/31/on-the-path-to-power-a-brief-review-on-robert-greenes-the-48-laws-of-power/"
 draft: false
 ---
@@ -18,7 +18,7 @@ draft: false
 <p></p>
 
 
-<div><figure><img loading="lazy" src="/assets/blog/on-the-path-to-power-1-the-48-laws-of-power.jpg" alt="" width="434" height="597" /></figure></div>
+<div><figure><img loading="lazy" src="/assets/blog/on-the-path-to-power/on-the-path-to-power-1-the-48-laws-of-power.jpg" alt="" width="434" height="597" /></figure></div>
 
 
 <p>The reason why I particularly felt enlightened after reading this book is because certain laws and statements have either harmoniously resonated with my own beliefs and principles, or aspired me to learn to become as such: Assuming flexibility and formlessness, adapting oneself with the surroundings, understanding the “insidious ability of words to be interpreted according to a person’s moods and insecurities”, maintaining a stance of neutrality and unpredictability, exercising selective honesty at times, saying less than necessary and learning when to stop.</p>

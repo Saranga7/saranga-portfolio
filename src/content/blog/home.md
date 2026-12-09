@@ -5,7 +5,7 @@ date: "2020-08-05"
 category: "poems"
 excerpt: "Up above ‘neath starry skies, my home lies; Far away from this land of hate, for ages and ages my home awaits. Wonder how I ended in the present where the fiery-frosty rain rules…"
 kind: "poem"
-coverImage: "/assets/blog/home-1-img_20230401_010506.jpg"
+coverImage: "/assets/blog/home/home-1-img_20230401_010506.jpg"
 originalUrl: "https://seventhinsight.wordpress.com/blog-2/poems/home/"
 draft: false
 ---
@@ -42,7 +42,7 @@ When my ears’ll hear the stream’s tone<br>
 I will have found my Home.</p>
 
 
-<figure><img loading="lazy" width="1024" height="759" src="/assets/blog/home-1-img_20230401_010506.jpg" alt="" /><figcaption>“A picture is worth a thousand words” ; my penpal, Alanis Cruz’s appreciable attempt to grace this poem with a visual description</figcaption></figure>
+<figure><img loading="lazy" width="1024" height="759" src="/assets/blog/home/home-1-img_20230401_010506.jpg" alt="" /><figcaption>“A picture is worth a thousand words” ; my penpal, Alanis Cruz’s appreciable attempt to grace this poem with a visual description</figcaption></figure>
 
 
 

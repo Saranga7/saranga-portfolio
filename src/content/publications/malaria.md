@@ -2,7 +2,7 @@
 year: 2025
 title: "Detection of Malaria Infection from parasite-free blood smears"
 authors: "Nicolas Bourriez*, Saranga Kingkor Mahanta*, Ivan Svatko, Eleanor Lacassagne, et al."
-venueOrStatus: "medRxiv (preprint)"
+venueOrStatus: "Malaria Journal (2026)"
 domains: ["Healthcare", "Computer Vision"]
 paperUrl: "https://link.springer.com/article/10.1186/s12936-026-06047-z"
 bibtex: |

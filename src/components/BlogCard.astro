@@ -37,7 +37,7 @@ const readingMinutes = Math.max(1, Math.ceil(wordCount / 220));
         {showReadingTime && <span>{readingMinutes} min read</span>}
       </div>
       <h2>{post.data.title}</h2>
-      {!minimal && <p>{post.data.excerpt}</p>}
+      {!minimal && post.data.excerpt && <p>{post.data.excerpt}</p>}
       <span class="read">Read <i aria-hidden="true">↗</i></span>
     </div>
   </a>

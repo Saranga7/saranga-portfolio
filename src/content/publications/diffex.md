@@ -2,7 +2,7 @@
 year: 2026
 title: "DiffEx: Explaining a Classifier with Diffusion Models to Identify Microscopic Cellular Variations"
 authors: "Anis Bourou*, Saranga Kingkor Mahanta*, Thomas Boyer, Auguste Genovesio"
-venueOrStatus: "Under review at MICCAI 2026"
+venueOrStatus: "arXiv (preprint)"
 domains: ["Generative AI", "Healthcare"]
 paperUrl: "https://arxiv.org/abs/2502.09663"
 bibtex: |

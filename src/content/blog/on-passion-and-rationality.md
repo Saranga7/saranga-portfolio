@@ -3,9 +3,9 @@ title: "On Passion and Rationality"
 slug: "on-passion-and-rationality"
 date: "2021-10-23"
 category: "write-ups"
-excerpt: "On finding a liveable line between reasoned decisions and the spontaneity that keeps life interesting."
+excerpt: "On finding a liveable line between rationality and spontaneity that keeps life interesting."
 kind: "reflection"
-coverImage: "/assets/blog/on-passion-and-rationality-1-pinkish-rose-flower-on-focus-51393-pixahive.jpg"
+coverImage: "/assets/blog/on-passion-and-rationality/on-passion-and-rationality-1-pinkish-rose-flower-on-focus-51393-pixahive.jpg"
 originalUrl: "https://seventhinsight.wordpress.com/2021/10/23/on-passion-and-rationality/"
 draft: false
 ---
@@ -15,7 +15,7 @@ draft: false
 
 <div>
 <div>
-<figure><img loading="lazy" width="1024" height="971" src="/assets/blog/on-passion-and-rationality-1-pinkish-rose-flower-on-focus-51393-pixahive.jpg" alt="" /><figcaption><a href="https://pixahive.com/photo/pinkish-rose-flower-on-focus/">https://pixahive.com/photo/pinkish-rose-flower-on-focus/</a></figcaption></figure>
+<figure><img loading="lazy" width="1024" height="971" src="/assets/blog/on-passion-and-rationality/on-passion-and-rationality-1-pinkish-rose-flower-on-focus-51393-pixahive.jpg" alt="" /><figcaption><a href="https://pixahive.com/photo/pinkish-rose-flower-on-focus/">https://pixahive.com/photo/pinkish-rose-flower-on-focus/</a></figcaption></figure>
 </div>
 
 
@@ -29,7 +29,7 @@ draft: false
 
 
 <div>
-<figure><img loading="lazy" width="910" height="606" src="/assets/blog/on-passion-and-rationality-2-bread-food-isolated-croissant-loaf-white.jpg" alt="" /><figcaption><a href="https://www.pxfuel.com/en/free-photo-xwafs">https://www.pxfuel.com/en/free-photo-xwafs</a></figcaption></figure>
+<figure><img loading="lazy" width="910" height="606" src="/assets/blog/on-passion-and-rationality/on-passion-and-rationality-2-bread-food-isolated-croissant-loaf-white.jpg" alt="" /><figcaption><a href="https://www.pxfuel.com/en/free-photo-xwafs">https://www.pxfuel.com/en/free-photo-xwafs</a></figcaption></figure>
 </div>
 </div>
 

@@ -3,13 +3,17 @@ title: "Thoughts"
 slug: "thoughts"
 date: "2025-07-20"
 category: "write-ups"
-excerpt: "Twists of fate, 25th December 2023 Two years ago, I missed a stark opportunity to visit Brno, Czech Republic, for a conference, Interspeech, a rather esteemed one for works related to…"
+excerpt: ""
 kind: "reflection"
 originalUrl: "https://seventhinsight.wordpress.com/thoughts/"
 draft: false
 ---
 
-<details><summary>Twists of fate, 25th December 2023</summary>
+<details><summary>Rain and Nostalgia, 17th August, 2026</summary>
+<p>Rain brings with it a sheer sense of nostalgia for me. Not all kinds of rain though. Not the city ones with floods and jammed traffic and chaos, but the quieter ones, the ones in hill stations. The rain fits in, gives it a sense of mysticism. Although not ideal to see the Matterhorn and the surrounding mountains in Zermatt, I relished the rain on the day I arrived. It reminded me a bit of the gloomy sky and stormy days of my childhood.</p>
+</details>
+
+<details><summary>Twists of Fate, 25th December 2023</summary>
 <p>Two years ago, I missed a stark opportunity to visit Brno, Czech Republic, for a conference, Interspeech, a rather esteemed one for works related to speech processing. My paper got rejected despite the fact that we won a <a href="https://dicova2021.github.io">competition</a> on diagnosing COVID-19 from cough sound recordings using deep learning. It was a special track of the conference. Anyway, that is not important.</p>
 
 

@@ -5,7 +5,7 @@ date: "2025-07-20"
 category: "travelogues"
 excerpt: "A return to a formative high-altitude trek—to Sandakphu at 11,930 feet—and the person who came back from it."
 kind: "travel"
-coverImage: "/assets/blog/high-altitude-trekking-to-sandakphu-1-1.png.webp"
+coverImage: "/assets/blog/high-altitude-trekking-to-sandakphu/high-altitude-trekking-to-sandakphu-1-1.png.webp"
 originalUrl: "https://seventhinsight.wordpress.com/2025/07/20/high-altidute-trekking-to-sandakphu-my-metamorphosis/"
 draft: false
 ---
@@ -98,7 +98,7 @@ draft: false
 
 
 
-<figure><img loading="lazy" width="1024" height="680" src="/assets/blog/high-altitude-trekking-to-sandakphu-1-1.png.webp" alt="" /><figcaption>The Black Lake</figcaption></figure>
+<figure><img loading="lazy" width="1024" height="680" src="/assets/blog/high-altitude-trekking-to-sandakphu/high-altitude-trekking-to-sandakphu-1-1.png.webp" alt="" /><figcaption>The Black Lake</figcaption></figure>
 
 
 
@@ -147,11 +147,11 @@ draft: false
 
 
 <figure>
-<figure><img loading="lazy" width="1024" height="681" src="/assets/blog/high-altitude-trekking-to-sandakphu-2-2.png.webp" alt="" /><figcaption>A magical sunrise</figcaption></figure>
+<figure><img loading="lazy" width="1024" height="681" src="/assets/blog/high-altitude-trekking-to-sandakphu/high-altitude-trekking-to-sandakphu-2-2.png.webp" alt="" /><figcaption>A magical sunrise</figcaption></figure>
 
 
 
-<figure><img loading="lazy" width="1024" height="680" src="/assets/blog/high-altitude-trekking-to-sandakphu-3-3.png.webp" alt="" /><figcaption>The Kangchenjunga range</figcaption></figure>
+<figure><img loading="lazy" width="1024" height="680" src="/assets/blog/high-altitude-trekking-to-sandakphu/high-altitude-trekking-to-sandakphu-3-3.png.webp" alt="" /><figcaption>The Kangchenjunga range</figcaption></figure>
 </figure>
 
 
@@ -206,7 +206,7 @@ draft: false
 
 
 
-<figure><img loading="lazy" width="1024" height="576" src="/assets/blog/high-altitude-trekking-to-sandakphu-4-5.png.webp" alt="" /><figcaption>Take nothing but memories, leave nothing but footprints</figcaption></figure>
+<figure><img loading="lazy" width="1024" height="576" src="/assets/blog/high-altitude-trekking-to-sandakphu/high-altitude-trekking-to-sandakphu-4-5.png.webp" alt="" /><figcaption>Take nothing but memories, leave nothing but footprints</figcaption></figure>
 
 
 
@@ -226,7 +226,7 @@ draft: false
 
 
 
-<figure><img loading="lazy" width="863" height="575" src="/assets/blog/high-altitude-trekking-to-sandakphu-5-4.png-edited.webp" alt="" /></figure>
+<figure><img loading="lazy" width="863" height="575" src="/assets/blog/high-altitude-trekking-to-sandakphu/high-altitude-trekking-to-sandakphu-5-4.png-edited.webp" alt="" /></figure>
 
 
 

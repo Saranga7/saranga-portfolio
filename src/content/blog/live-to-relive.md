@@ -5,7 +5,7 @@ date: "2020-04-06"
 category: "write-ups"
 excerpt: "A rooftop meditation on memory, experience, and the moments we hope to relive."
 kind: "reflection"
-coverImage: "/assets/blog/live-to-relive-1-3.jpg"
+coverImage: "/assets/blog/live-to-relive/live-to-relive-1-3.jpg"
 originalUrl: "https://seventhinsight.wordpress.com/2020/04/06/yo/"
 draft: false
 ---
@@ -22,7 +22,7 @@ draft: false
 
 
 <div>
-<figure><img loading="lazy" width="1024" height="680" src="/assets/blog/live-to-relive-1-3.jpg" alt="" /></figure>
+<figure><img loading="lazy" width="1024" height="680" src="/assets/blog/live-to-relive/live-to-relive-1-3.jpg" alt="" /></figure>
 </div>
 </div>
 
@@ -30,7 +30,7 @@ draft: false
 
 <div>
 <div>
-<figure><img loading="lazy" width="1024" height="576" src="/assets/blog/live-to-relive-2-img_20181229_092343.jpg" alt="" /></figure>
+<figure><img loading="lazy" width="1024" height="576" src="/assets/blog/live-to-relive/live-to-relive-2-img_20181229_092343.jpg" alt="" /></figure>
 </div>
 
 

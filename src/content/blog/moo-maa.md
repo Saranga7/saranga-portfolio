@@ -3,9 +3,9 @@ title: "Moo-Maa"
 slug: "moo-maa"
 date: "2020-08-06"
 category: "write-ups"
-excerpt: "A piece from the early Seventh Insight archive."
+excerpt: "Of cows and goats"
 kind: "prose"
-coverImage: "/assets/blog/moo-maa-1-1f4a2ff2-e976-4caf-b99c-465b028bdc82.jpg"
+coverImage: "/assets/blog/moo-maa/moo-maa-1-1f4a2ff2-e976-4caf-b99c-465b028bdc82.jpg"
 originalUrl: "https://seventhinsight.wordpress.com/2020/08/06/moo-maa/"
 draft: false
 ---
@@ -16,7 +16,7 @@ draft: false
 
 <div>
 <div>
-<figure><img loading="lazy" width="473" height="1024" src="/assets/blog/moo-maa-1-1f4a2ff2-e976-4caf-b99c-465b028bdc82.jpg" alt="" style="width:411px;height:892px" /></figure>
+<figure><img loading="lazy" width="473" height="1024" src="/assets/blog/moo-maa/moo-maa-1-1f4a2ff2-e976-4caf-b99c-465b028bdc82.jpg" alt="" style="width:411px;height:892px" /></figure>
 </div>
 
 
@@ -42,7 +42,7 @@ draft: false
 
 
 <div>
-<figure><img loading="lazy" width="1024" height="566" src="/assets/blog/moo-maa-2-whatsapp-image-2020-08-06-at-8.09.54-pm.jpeg" alt="" style="width:650px;height:361px" /></figure>
+<figure><img loading="lazy" width="1024" height="566" src="/assets/blog/moo-maa/moo-maa-2-whatsapp-image-2020-08-06-at-8.09.54-pm.jpeg" alt="" style="width:650px;height:361px" /></figure>
 
 
 
