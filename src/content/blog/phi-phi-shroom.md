@@ -17,6 +17,8 @@ Prahar had two cans of cold coffee while Shamim and I had a glass of pineapple j
 
 <figure><img src="/assets/blog/phi-phi-shroom/img_2393.webp" alt="Friends seated beside drinks, with mushrooms held in the foreground." width="1050" height="1400" loading="lazy" decoding="async" /></figure>
 
+## The Experience
+
 We were sitting on some beach chairs near the entrance of our hostel (Blanco Beach Bar & Hostel), which was right on the Loh Dalum Beach of the island. There was a half-full/empty glass on the table in front of us. That’s when a 36-year-old Indian solo traveller from Mumbai spawned out of nowhere, urging us to cheer his drink. We had to clarify that wasn't our glass.
 
 We danced a bit at our hostel, and then I paid 200 Bahts to a local to smear some paint on my face and the back of my right hand. His practiced hands drew floral patterns that shone in the party light of the hostel. Shamim followed suit.
