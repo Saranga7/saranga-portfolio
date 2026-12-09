@@ -60,11 +60,11 @@ After spraying some of the mosquito repellent, I sat down again on the sand, but
 
 <figure><img src="/assets/blog/phi-phi-shroom/img_6419.webp" alt="Sitting on the sand at night, with face paint and a patterned shirt glowing under blue light." width="1200" height="1600" loading="lazy" decoding="async" /></figure>
 
-I started to focus again on the waves and the sand, and I realized that I was able to observe very fine details. If I focused a bit too long, I could conjure up imaginary hazy transitions. Prahar joined me on the steps.
+I started to focus again on the waves and the sand, and I realized that I was able to observe very fine details. If I focused a bit too long, I could conjure up imaginary hazy transitions. Prahar joined me on the steps. He was finally able to see some patterns in the lights, but he said that he was also having an "exothermic reaction" in his body!
 
-Emmy, the wild Swedish girl who was part of the three-way kiss with Ivan the Viking and his black plus-sized girlfriend, which we witnessed earlier (amongst other lewd acts), was still dancing as if the night had only begun. She approached us and asked if we saw her slippers, which we didn’t. We just told her to wear a pair that was lying abandoned in the sand, as these kinds of exchanges are common practice in such venues, but I think she found her own pair right after.
+Emmy, a pretty Swedish girl who was part of a three-way kiss with Ivan the Viking and his wild African-American girlfriend, which we witnessed earlier (amongst other lewd acts), was still dancing as if the night had only begun. She approached us and asked if we saw her slippers, which we didn’t. We just told her to wear a pair that was lying abandoned in the sand, as these kinds of exchanges are common practice in such venues, but I think she found her own pair right after.
 
-She was being approached by dudes from time to time. A few of them were trying to force themselves on her despite her visible reluctance. We were not in the right state to do anything about it. Fortunately, things didn’t escalate, and it seemed like Emmy had her fair share of experience handling these situations.
+She was being approached by dudes from time to time. A few of them were trying to force themselves on her despite her visible reluctance. We were not in the right state to do anything about it. Fortunately, things didn’t go too much out of hand, and she managed to somehow evade those encounters. It seemed like Emmy had had her fair share of experience handling situations like that.
 
 Since it was past 2 AM, the music gradually died out, and the crowd thinned, so it was perfect to keep sitting and observing. Emmy trotted towards the clubs in the distance where the music was still booming. Gotta admire that kind of energy.
 
