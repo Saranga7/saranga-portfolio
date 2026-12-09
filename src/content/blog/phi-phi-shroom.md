@@ -88,9 +88,11 @@ I felt no pain, no numbness. I was comfortable in any posture. It didn’t matte
 
 I saw stars in the gaps between clouds; I saw couples making out in the sea, the cats slinking around me, two Thai locals engaged in their own conversation about god-knows-what, the perpetually sweeping waves.
 
-Things were just happening around me, and I was nothing but a spectator of this apparent reality. Nothing was good. Nothing was bad. A prolonged *kenjataimu*. It was very peaceful even though I was introspecting on steroids. I could hear my own voice performing a commentary, my mind talking to my consciousness (or the other way round), explaining to myself what I was seeing, what I was feeling.
+Things were just happening around me, and I was nothing but a spectator of this apparent reality. Nothing was good. Nothing was bad. I transcended human emotions. A prolonged state of *kenjataimu*, if I may. It was very peaceful even though I was introspecting on steroids. I could hear my own voice performing a commentary, my mind talking to my consciousness (or the other way round), explaining to myself what I was seeing, what I was feeling.
 
-I was understanding reality, or perhaps enforcing my own beliefs about it. I knew we were all connected somehow. We were united. We were one.
+I was understanding reality, or perhaps merely enforcing my own beliefs about it. I somehow knew that we were all connected, all part of the same consciousness. 
+
+We are united, we are One.
 
 ## Epilogue
 
