@@ -1,6 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import BlogLayout from "../../layouts/BlogLayout.astro";
+import ArticlePassword from "../../components/ArticlePassword.astro";
 import { blogDate, categoryLabel } from "../../data/blog";
 
 export async function getStaticPaths() {
@@ -82,7 +83,7 @@ const showReadingFeatures = !["poem", "haiku"].includes(post.data.kind)
           >Email</a>
         </div>
       </aside>
-      <div class="article-prose"><Content /></div>
+      <div class="article-prose"><ArticlePassword locked={post.data.slug === "phi-phi-shroom"}><Content /></ArticlePassword></div>
     </div>
 
     <footer class="article-footer container">
